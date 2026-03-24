@@ -30,6 +30,7 @@ public class EventConfig {
 
     public static string REFRESHBALANCEATTR = "REFRESHBALANCEATTR";
 
+
 }
 public interface IEventInfo
 {
